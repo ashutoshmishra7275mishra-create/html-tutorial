@@ -1,0 +1,125 @@
+
+button{
+    color:chartreuse;
+    background-color: green;
+
+}
+
+body{
+    background-color: rgb(200,250,0);
+}
+#box{
+    background-color: green;
+    color:brown;
+}
+h1,h2,h3{
+    background-color: lightcyan;
+}
+p{
+    text-align: red;
+}
+h1{
+    text-align:center;
+    text-decoration: underline;
+}
+#one{
+    font-size: 25px;
+    line-height: normal;
+text-transform: lowercase;
+}
+#three{
+    font:10px ;
+}
+
+    font-family::cue-region(), Times, serif
+
+div{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    border: 2px solid brown;
+    border-radius: 50%;
+    padding : 1px 2px 3px 4px;
+    margin-top: 50px;
+}
+div{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+border-radius: 50%;
+}
+
+
+#navbar{
+    background-color: #0f1111;
+}
+button{
+    background-color: #0f1111;
+}
+#logo{
+    color:#f08804;
+    font-size: 25px;
+}
+a {
+    margin-right: 200px;
+    text-decoration: none;
+}
+
+div{
+    background-color: brown;
+    display: inline;
+}
+button{
+    display: block;
+}
+div{
+    width: 100px;
+    height: 100px;
+    margin: 25px;
+    padding: 25px;
+    display: inline-block;
+}
+
+footer{
+    background-color: #0f1111;
+    color: white;
+    text-align: center;
+}
+
+/* #box{
+    background-color: url("cat_photo.jpg.jpg");
+    background-size: cover;
+} */
+
+
+/* div{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    display: inline-block;
+}*/
+ #body{
+    background-image: url("cat_photo.jpeg.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position-x: 0cap;
+} 
+/*div{
+    height:100px;
+    width:100px;
+    background-color: aqua;
+    border:2px solid black;
+    display:inline-block;
+}
+#box1{
+    background-image:url("cat_photo.jpg");
+    background-size:cover;
+    background-repeat:no-repeat;
+}*/
+#container{
+    width:800px;
+    height:200px;
+    display:flex;
+}

@@ -1,0 +1,29 @@
+/* h1{
+    color:green
+}
+p{
+    color:darkviolet
+}
+button{
+    color:red
+    
+}
+body{
+    /* background-color: black; */
+    /* color:rgb(rgb(255, 0, 0), green, blue)
+}     */
+*{
+    color:blueviolet
+}
+button{
+    color:brown
+}
+#headingOne{
+    color:chocolate
+}
+#headingTwo{
+    color:yellow
+}
+.myclass{
+    color:magenta
+}
