@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Security Command Center</title>
+
+    <link rel="stylesheet" href="style3.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>CYBER SECURITY COMMAND CENTER</h1>
+
+        <div class="clock-box">
+            <h2>Live System Clock</h2>
+            <div id="clock">00:00:00</div>
+        </div>
+
+        <div class="card">
+            <h2>Password Strength Analyzer</h2>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter Password"
+            >
+
+            <button onclick="checkPassword()">
+                Analyze Password
+            </button>
+
+            <div class="bar">
+                <div id="strength"></div>
+            </div>
+
+            <h3 id="result"></h3>
+        </div>
+
+        <div class="card">
+
+            <h2>Virus Scan Simulation</h2>
+
+            <button onclick="startScan()">
+                Start Scan
+            </button>
+
+            <h3 id="scanResult">
+                Waiting...
+            </h3>
+
+        </div>
+
+        <div class="card">
+
+            <h2>System Information</h2>
+
+            <p id="platform"></p>
+
+            <p id="language"></p>
+
+            <p id="screenSize"></p>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Security Alerts</h2>
+
+            <ul id="alerts">
+            </ul>
+
+        </div>
+
+    </div>
+
+    <script src="script1.js"></script>
+
+</body>
+</html>

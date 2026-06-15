@@ -1,30 +1,30 @@
-let age=21;
-age=18;
-age=20;
-age=17;
-console.log(age);
-const student={
-    fullName:"Ashutosh Mishra",
-    age:21,
+// let age=21;
+// age=18;
+// age=20;
+// age=17;
+// console.log(age);
+// const student={
+//     fullName:"Ashutosh Mishra",
+//     age:21,
     
-    isPass:true,
-};
-student["age"]=student["age"]+1;
-//  console.log(student);
-console.log(student["age"]);
-student["name"]="Roshan Shingh"
-console.log(student["name"]);
+//     isPass:true,
+// };
+// student["age"]=student["age"]+1;
+// //  console.log(student);
+// console.log(student["age"]);
+// student["name"]="Roshan Shingh"
+// console.log(student["name"]);
 
 
 
 // practice question
-// const product={
-//     title:"Ball Pen",
-//     rating:4,
-//     offer:5,
-//     price:270,
-// };
-// console.log(product);
+const product={
+    title:"Ball Pen",
+    rating:4,
+    offer:5,
+    price:270,
+};
+console.log(product);
 
 
 //practice2

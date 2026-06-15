@@ -1,0 +1,457 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            font-family:"Gilroy";
+            box-sizing:border-box;
+        }
+        html,body{
+            width:100%;
+            height:100%
+        }
+        #main{
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            width:100%;
+            height:100%;
+        
+        }
+        #btn{
+            padding: 12px 22px;
+            background-color: red;
+            color: white;
+            font-weight:600;
+            border-radius: 5px;
+        }
+        #main #btn:hover{
+            background-color: rgb(24,82,66);
+        }
+    </style>
+</head>
+<body>
+    <div id="main">
+        <form action="">
+            <input type="text" placeholder="name">
+            <input type="text" placeholder="age">
+            <input type="text" placeholder="email">
+            <input type="submit">
+        </form>
+    </div>
+    <div id="main">
+        <input id="fileinp" type="file">
+        <div id="btn">Upload File</div>
+    </div> 
+<h3 id="device">Select your device</h3>
+    <select>
+    <option selected disabled>Choose your device</option>
+        <option value="smartphone">Smartphone</option>
+        <option value="tablet">Tablet</option>
+        <option value="laptop">Laptop</option> 
+</select> 
+
+    <h1>hey kaise ho</h1> 
+<input type="text" placeholder="Enter your name"> 
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Enim porro ut veritatis cumque, quo animi atque praesentium, accusamus tempore iste a in? Tenetur minima corporis natus consequuntur illum? Corporis, dignissimos.</p> 
+<h1 class="abcd">hey kaise ho</h1>
+
+    <a href="https://www.google.com">Google</a>  <div>
+    <h1>hey kaise ho</h1>
+    <h1>hey kaise ho</h1>
+    <h1>hey kaise ho</h1>
+</div> 
+    <script src="script.js" ></script>
+</body>
+</html>  -->
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BharatOS // Unified National Super-App Terminal</title>
+    <style>
+        /* ==========================================================================
+           ADVANCED SUPER-APP ENTERPRISE UI TOKENS
+           ========================================================================== */
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+        :root {
+            --surface-bg: #0f172a;
+            --card-bg: #1e293b;
+            --accent-blue: #38bdf8;
+            --accent-green: #4ade80;
+            --accent-purple: #c084fc;
+            --text-light: #f8fafc;
+            --text-dim: #94a3b8;
+            --border-line: rgba(255, 255, 255, 0.08);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        body {
+            background-color: var(--surface-bg);
+            color: var(--text-light);
+            height: 100vh;
+            display: flex;
+            overflow: hidden;
+        }
+
+        /* App Master Layout */
+        .super-app-wrapper {
+            display: flex;
+            width: 100%;
+            height: 100%;
+        }
+
+        /* Vertical Control Switchboard (Navigation) */
+        nav {
+            width: 280px;
+            background: linear-gradient(180deg, #111827 0%, #0f172a 100%);
+            border-right: 1px solid var(--border-line);
+            padding: 30px 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .app-branding h2 {
+            font-size: 1.6rem;
+            font-weight: 800;
+            background: linear-gradient(90deg, #38bdf8, #c084fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: -0.5px;
+        }
+
+        .app-branding p {
+            font-size: 0.75rem;
+            color: var(--text-dim);
+            text-transform: uppercase;
+            margin-top: 4px;
+            letter-spacing: 1px;
+        }
+
+        .service-selectors {
+            margin-top: 40px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .nav-btn {
+            background: transparent;
+            border: 1px solid transparent;
+            color: var(--text-dim);
+            padding: 14px 18px;
+            border-radius: 12px;
+            text-align: left;
+            font-size: 0.95rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-btn:hover, .nav-btn.active {
+            background: var(--card-bg);
+            color: var(--text-light);
+            border-color: var(--border-line);
+        }
+
+        .nav-btn.active[data-core="qcommerce"] { border-left: 4px solid var(--accent-green); }
+        .nav-btn.active[data-core="mobility"] { border-left: 4px solid var(--accent-blue); }
+        .nav-btn.active[data-core="utilities"] { border-left: 4px solid var(--accent-purple); }
+
+        /* Main Omnichannel Deck */
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            background: #0b0f19;
+        }
+
+        header {
+            padding: 20px 40px;
+            border-bottom: 1px solid var(--border-line);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(10px);
+        }
+
+        .omnibar {
+            width: 450px;
+            background: var(--card-bg);
+            border: 1px solid var(--border-line);
+            padding: 12px 20px;
+            border-radius: 30px;
+            color: #fff;
+            outline: none;
+            font-size: 0.9rem;
+            transition: all 0.3s;
+        }
+
+        .omnibar:focus {
+            border-color: var(--accent-blue);
+            box-shadow: 0 0 15px rgba(56, 189, 248, 0.15);
+        }
+
+        /* Split Workspace Matrix */
+        .workspace-matrix {
+            display: flex;
+            flex: 1;
+            overflow: hidden;
+        }
+
+        .grid-viewport {
+            flex: 2;
+            padding: 30px 40px;
+            overflow-y: auto;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        /* Multi-Service Poly-Card */
+        .poly-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-line);
+            border-radius: 20px;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-height: 200px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .poly-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+        }
+
+        .poly-card .badge {
+            align-self: flex-start;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .poly-card.qcommerce .badge { background: rgba(74, 222, 128, 0.1); color: var(--accent-green); }
+        .poly-card.mobility .badge { background: rgba(56, 189, 248, 0.1); color: var(--accent-blue); }
+        .poly-card.utilities .badge { background: rgba(192, 132, 252, 0.1); color: var(--accent-purple); }
+
+        .poly-card h3 {
+            font-size: 1.2rem;
+            margin-top: 12px;
+            font-weight: 700;
+        }
+
+        .poly-card p {
+            color: var(--text-dim);
+            font-size: 0.85rem;
+            margin-top: 6px;
+            line-height: 1.4;
+        }
+
+        .action-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.04);
+            padding-top: 15px;
+        }
+
+        .interactive-trigger-btn {
+            background: var(--surface-bg);
+            border: 1px solid var(--border-line);
+            color: #fff;
+            padding: 10px 18px;
+            border-radius: 10px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .poly-card.qcommerce .interactive-trigger-btn:hover { background: var(--accent-green); color: #000; }
+        .poly-card.mobility .interactive-trigger-btn:hover { background: var(--accent-blue); color: #000; }
+        .poly-card.utilities .interactive-trigger-btn:hover { background: var(--accent-purple); color: #000; }
+
+        /* Unified Checkouts/Processing Panel */
+        .cart-ledger-sidebar {
+            flex: 1;
+            max-width: 420px;
+            background: linear-gradient(180deg, #111827 0%, #0f172a 100%);
+            border-left: 1px solid var(--border-line);
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .sidebar-title-block {
+            padding: 25px;
+            border-bottom: 1px solid var(--border-line);
+            font-size: 1.15rem;
+            font-weight: 700;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .compiled-queue-list {
+            flex: 1;
+            overflow-y: auto;
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .queue-node-item {
+            background: var(--card-bg);
+            border: 1px solid var(--border-line);
+            padding: 16px;
+            border-radius: 14px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .queue-node-item h5 { font-size: 0.95rem; font-weight: 600; }
+        .queue-node-item span { font-size: 0.8rem; color: var(--text-dim); display: block; margin-top: 2px;}
+
+        .purge-node-btn {
+            background: transparent;
+            border: none;
+            color: #ef4444;
+            font-weight: 600;
+            font-size: 0.8rem;
+            cursor: pointer;
+        }
+
+        .checkout-summary-block {
+            padding: 25px;
+            border-top: 1px solid var(--border-line);
+            background: rgba(0,0,0,0.2);
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .meta-data-row {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.9rem;
+            color: var(--text-dim);
+        }
+
+        .master-dispatch-btn {
+            background: linear-gradient(90deg, #38bdf8 0%, #c084fc 100%);
+            color: #0f172a;
+            border: none;
+            width: 100%;
+            padding: 16px;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 1rem;
+            cursor: pointer;
+            box-shadow: 0 8px 25px rgba(56, 189, 248, 0.2);
+            transition: transform 0.2s;
+        }
+
+        .master-dispatch-btn:hover {
+            transform: translateY(-1px);
+            opacity: 0.95;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="super-app-wrapper">
+        <nav>
+            <div class="app-branding">
+                <h2>BHARAT // OS</h2>
+                <p>National Ecosystem Console</p>
+                
+                <div class="service-selectors">
+                    <button class="nav-btn active" data-core="all">🌐 All Ecosystem Hubs</button>
+                    <button class="nav-btn" data-core="qcommerce">📦 Quick Commerce</button>
+                    <button class="nav-btn" data-core="mobility">🚕 Mobility & Cabs</button>
+                    <button class="nav-btn" data-core="utilities">⚡ Public Utilities</button>
+                </div>
+            </div>
+
+            <div style="font-family: monospace; font-size: 0.75rem; color: var(--text-dim);">
+                SECURE DISTRIBUTED RUNTIME v4.02
+            </div>
+        </nav>
+
+        <main>
+            <header>
+                <input type="text" class="omnibar" id="omniSearchEngine" placeholder="Search products, book cabs, or enter consumer contract IDs...">
+                <div style="font-size: 0.9rem; font-weight: 600;">System Stream: <span style="color: var(--accent-green)">● ONLINE</span></div>
+            </header>
+
+            <div class="workspace-matrix">
+                <section class="grid-viewport">
+                    <h2 id="moduleTitle" style="font-size: 1.5rem; font-weight: 700;">All Ecosystem Hubs</h2>
+                    <div class="services-grid" id="masterGridContainer">
+                        </div>
+                </section>
+
+                <section class="cart-ledger-sidebar">
+                    <div class="sidebar-title-block">
+                        <span>Unified Cart Registry</span>
+                        <span id="globalBadgeCount" style="background: rgba(255,255,255,0.05); padding: 4px 12px; border-radius: 20px; font-size: 0.8rem; border: 1px solid var(--border-line);">0</span>
+                    </div>
+
+                    <div class="compiled-queue-list" id="compiledQueueContainer">
+                        </div>
+
+                    <div class="checkout-summary-block">
+                        <div class="meta-data-row">
+                            <span>Active System Handshakes</span>
+                            <span id="handshakeCount">0 Modules</span>
+                        </div>
+                        <div class="meta-data-row" style="font-size: 1.2rem; font-weight: 700; color: #fff; border-top: 1px dashed var(--border-line); padding-top: 12px;">
+                            <span>Aggregate Price</span>
+                            <span id="aggregatedPrice">₹0.00</span>
+                        </div>
+                        <button class="master-dispatch-btn" id="masterDispatchBtn">Execute Universal Order</button>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
